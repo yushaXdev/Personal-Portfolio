@@ -10,7 +10,7 @@
 
 :root {
   --bg-main: #000600;
-  --bg-surface: #001c3ae5;
+  --bg-surface: #00162ed8;
   --bg-card-hover: #001529d0;
 
   --text-main: #f8fafc;
@@ -777,8 +777,8 @@ section {
 }
 
 .skill-category {
-  background: var(--bg-surface);
-  border: 1px solid var(--border-premium);
+  /* background: var(--bg-surface); */
+  /* border: 1px solid var(--border-premium); */
   border-radius: 12px;
   padding: 30px;
   transition: all 0.4s ease;

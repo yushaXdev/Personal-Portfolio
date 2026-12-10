@@ -132,13 +132,13 @@ gsap.fromTo(".contact-container",
 // Particles
 particlesJS("particles-js", {
   "particles": {
-    "number": { "value": 65, "density": { "enable": true, "value_area": 1000 } },
+    "number": { "value": 55, "density": { "enable": true, "value_area": 1000 } },
     "color": { "value": "#FFC300" },
     "shape": { "type": "circle" },
-    "opacity": { "value": 0.8, "random": true },
-    "size": { "value": 2.6, "random": true },
+    "opacity": { "value": 0.6, "random": true },
+    "size": { "value": 2.5, "random": true },
     "line_linked": { "enable": false, "distance": 120, "color": "#FFC300", "opacity": 0.02, "width": 0 },
-    "move": { "enable": true, "speed": 5.0, "direction": "none", "random": false, "straight": false, "out_mode": "out", "bounce": true }
+    "move": { "enable": true, "speed": 3.0, "direction": "none", "random": false, "straight": false, "out_mode": "out", "bounce": true }
   },
   "interactivity": {
     "detect_on": "window",
